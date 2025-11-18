@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**khentdev/khentdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Khent, a full-stack developer based in the Philippines.
 
-Here are some ideas to get you started:
+I build applications around whatever catches my interest. If an idea sounds cool enough, I'll probably build it and ship it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main stack is Node.js, TypeScript, Prisma, Postgres, TailwindCSS, and Vue. For design work, I lean on Figma and Colorway.
+
+Right now I'm exploring Docker and planning a fitness blog that blends my training background with dev work.
+
+**Fun Facts:**
+
+- Calisthenics static athlete (training for planche, frontlever)
+- I love Coffee and whey protein
+- I build things because I'm curious, not because I have to
