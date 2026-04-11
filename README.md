@@ -2,14 +2,37 @@
 
 I'm Khent, a full-stack developer based in the Philippines.
 
-I build applications around whatever catches my interest. If an idea sounds cool enough, I'll probably build it and ship it.
+I build clean, scalable, and production-ready web applications, with a focus on backend systems, performance, and SEO-driven architecture.
 
-My main stack is Node.js, TypeScript, Prisma, Postgres, TailwindCSS, and Nuxt. For design work, I lean on Figma and Colorway.
+Recently, I migrated a Vue SPA Gym Directory into a Nuxt-powered application, improving SEO, rendering strategy (SSR/SSG), and overall performance.
 
-Right now I'm exploring Nuxt and planning to rework my gym directory using it for better SEO.
+## Tech Stack
 
-**Fun Facts:**
+* Backend: Node.js, TypeScript, Prisma, PostgreSQL
+* Frontend: Nuxt, TypeScript, TailwindCSS
 
-- Calisthenics static athlete (training for planche, frontlever)
-- I love Coffee and whey protein
-- I build things because I'm curious, not because I have to
+## Development Tools
+
+- Git & GitHub
+- Postman
+- Prisma Studio
+- VS Code
+- Figma
+
+## Deployment & Infrastructure
+
+- Vercel (frontend hosting)
+- Render (backend services)
+- Neon (serverless PostgreSQL)
+
+## Current Focus
+
+* Building SEO-friendly applications using Nuxt (SSR/SSG/ISR)
+* Designing clean backend systems with Node.js, Prisma, and PostgreSQL
+* Improving performance, caching strategies, and data flow
+
+## Fun Facts
+
+* Calisthenics athlete (training planche & front lever)
+* Coffee + whey protein enjoyer
+* I build things out of curiosity — and ship them
