@@ -8,7 +8,7 @@ Recently, I migrated a Vue SPA Gym Directory into a Nuxt-powered application, im
 
 ## Tech Stack
 
-* Backend: Node.js, TypeScript, Prisma, PostgreSQL
+* Backend: Node.js, Hono, TypeScript, Prisma, PostgreSQL
 * Frontend: Nuxt, TypeScript, TailwindCSS
 
 ## Development Tools
@@ -17,7 +17,7 @@ Recently, I migrated a Vue SPA Gym Directory into a Nuxt-powered application, im
 - Postman
 - Prisma Studio
 - VS Code
-- Figma
+- Docker (local development)
 
 ## Deployment & Infrastructure
 
@@ -27,10 +27,10 @@ Recently, I migrated a Vue SPA Gym Directory into a Nuxt-powered application, im
 
 ## Current Focus
 
-* Building SEO-friendly applications using Nuxt (SSR/SSG/ISR)
-* Designing clean backend systems with Node.js, Prisma, and PostgreSQL
-* Improving performance, caching strategies, and data flow
-
+* Building a SaaS MVP (private — coming soon)
+* Designing multi-tenant backend systems with row-level isolation
+* Writing integration tests with Vitest
+  
 ## Fun Facts
 
 * Calisthenics athlete (training planche & front lever)
